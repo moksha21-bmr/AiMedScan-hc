@@ -1,0 +1,1186 @@
+{
+  "Common Cold": {
+    "severity": "mild",
+    "explanation": "A viral infection affecting the upper respiratory tract. Usually self-limiting.",
+    "precautions": [
+      "Rest",
+      "Stay warm",
+      "Drink fluids",
+      "Avoid contact with others"
+    ],
+    "recommendations": [
+      "OTC pain relief",
+      "Decongestants",
+      "Honey & lemon tea"
+    ]
+  },
+  "Influenza": {
+    "severity": "moderate",
+    "explanation": "A contagious respiratory illness caused by influenza viruses.",
+    "precautions": [
+      "Rest at home",
+      "Stay hydrated",
+      "Avoid contact with vulnerable people"
+    ],
+    "recommendations": [
+      "Antiviral medication if prescribed",
+      "Paracetamol for fever",
+      "Plenty of fluids"
+    ]
+  },
+  "COVID-19": {
+    "severity": "moderate",
+    "explanation": "Viral infection caused by SARS-CoV-2. Follow official health guidelines.",
+    "precautions": [
+      "Isolate immediately",
+      "Wear a mask",
+      "Monitor oxygen levels",
+      "Seek care if breathless"
+    ],
+    "recommendations": [
+      "Test and report",
+      "Rest",
+      "Antiviral if prescribed",
+      "Monitor symptoms"
+    ]
+  },
+  "Pneumonia": {
+    "severity": "severe",
+    "explanation": "Infection inflaming the lungs' air sacs. Requires professional evaluation.",
+    "precautions": [
+      "Seek medical care promptly",
+      "Rest",
+      "Complete antibiotic course"
+    ],
+    "recommendations": [
+      "Antibiotics as prescribed",
+      "Oxygen if needed",
+      "Physiotherapy"
+    ]
+  },
+  "Bronchitis": {
+    "severity": "moderate",
+    "explanation": "Inflammation of the airways, usually caused by viral infection.",
+    "precautions": [
+      "Rest",
+      "Avoid smoke",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Bronchodilator inhaler",
+      "Cough syrup",
+      "Steam inhalation"
+    ]
+  },
+  "Asthma": {
+    "severity": "moderate",
+    "explanation": "Chronic condition affecting the airways causing breathing difficulty.",
+    "precautions": [
+      "Identify and avoid triggers",
+      "Carry reliever inhaler",
+      "Monitor peak flow"
+    ],
+    "recommendations": [
+      "Reliever inhaler (Salbutamol)",
+      "Preventer inhaler as prescribed",
+      "Avoid cold air"
+    ]
+  },
+  "Tuberculosis": {
+    "severity": "severe",
+    "explanation": "Bacterial infection primarily affecting the lungs. Requires long-term treatment.",
+    "precautions": [
+      "Seek immediate medical care",
+      "Complete full treatment course",
+      "Isolate if infectious"
+    ],
+    "recommendations": [
+      "DOTS therapy as prescribed",
+      "Nutritious diet",
+      "Regular follow-up"
+    ]
+  },
+  "Dengue Fever": {
+    "severity": "severe",
+    "explanation": "Mosquito-borne viral infection. Monitor platelet levels.",
+    "precautions": [
+      "Seek medical care",
+      "Rest",
+      "Monitor for warning signs of severe dengue"
+    ],
+    "recommendations": [
+      "Hydration",
+      "Paracetamol only (NO ibuprofen/aspirin)",
+      "Hospitalisation if platelets drop"
+    ]
+  },
+  "Malaria": {
+    "severity": "severe",
+    "explanation": "Parasitic infection transmitted by mosquitoes. Requires prompt treatment.",
+    "precautions": [
+      "Seek medical care immediately",
+      "Complete full antimalarial course"
+    ],
+    "recommendations": [
+      "Antimalarial drugs as prescribed",
+      "Paracetamol for fever",
+      "Rest and hydration"
+    ]
+  },
+  "Typhoid": {
+    "severity": "moderate",
+    "explanation": "Bacterial infection caused by Salmonella Typhi via contaminated food/water.",
+    "precautions": [
+      "Complete antibiotic course",
+      "Practice strict food hygiene",
+      "Rest"
+    ],
+    "recommendations": [
+      "Antibiotics as prescribed",
+      "Soft nutritious diet",
+      "Oral rehydration salts"
+    ]
+  },
+  "Hepatitis A": {
+    "severity": "moderate",
+    "explanation": "Viral liver infection spread through contaminated food and water.",
+    "precautions": [
+      "Rest",
+      "Avoid alcohol",
+      "Practice good hand hygiene"
+    ],
+    "recommendations": [
+      "Supportive care",
+      "High-calorie diet",
+      "Avoid hepatotoxic drugs"
+    ]
+  },
+  "Hepatitis B": {
+    "severity": "severe",
+    "explanation": "Viral liver infection spread through blood and body fluids.",
+    "precautions": [
+      "Seek specialist care",
+      "Avoid alcohol",
+      "Do not share needles/personal items"
+    ],
+    "recommendations": [
+      "Antiviral medication as prescribed",
+      "Regular liver monitoring",
+      "Vaccination of contacts"
+    ]
+  },
+  "Gastroenteritis": {
+    "severity": "mild",
+    "explanation": "Inflammation of stomach and intestines, often called stomach flu.",
+    "precautions": [
+      "Stay hydrated",
+      "Rest",
+      "Avoid dairy and fatty foods"
+    ],
+    "recommendations": [
+      "ORS (oral rehydration salts)",
+      "BRAT diet",
+      "Probiotics"
+    ]
+  },
+  "Irritable Bowel Syndrome": {
+    "severity": "mild",
+    "explanation": "Chronic GI condition causing abdominal pain and altered bowel habits.",
+    "precautions": [
+      "Identify trigger foods",
+      "Manage stress",
+      "Eat regular meals"
+    ],
+    "recommendations": [
+      "High-fibre diet",
+      "Antispasmodics",
+      "Stress management"
+    ]
+  },
+  "Appendicitis": {
+    "severity": "severe",
+    "explanation": "Inflammation of the appendix requiring urgent medical attention.",
+    "precautions": [
+      "Seek emergency care immediately \u2014 do not delay"
+    ],
+    "recommendations": [
+      "Surgical intervention (appendectomy)",
+      "Antibiotics"
+    ]
+  },
+  "Urinary Tract Infection": {
+    "severity": "mild",
+    "explanation": "Bacterial infection of the urinary tract.",
+    "precautions": [
+      "Complete antibiotic course",
+      "Stay hydrated",
+      "Urinate frequently"
+    ],
+    "recommendations": [
+      "Antibiotics as prescribed",
+      "Plenty of water",
+      "Cranberry juice"
+    ]
+  },
+  "Kidney Stones": {
+    "severity": "moderate",
+    "explanation": "Hard deposits in the kidneys causing severe pain.",
+    "precautions": [
+      "Stay very well hydrated",
+      "Seek care for severe pain"
+    ],
+    "recommendations": [
+      "Pain relief",
+      "High fluid intake",
+      "Dietary changes",
+      "Medical intervention if stone large"
+    ]
+  },
+  "Diabetes Type 2": {
+    "severity": "moderate",
+    "explanation": "Chronic metabolic disorder with elevated blood sugar levels.",
+    "precautions": [
+      "Monitor blood sugar regularly",
+      "Follow dietary advice",
+      "Take medication as prescribed"
+    ],
+    "recommendations": [
+      "Metformin or insulin as prescribed",
+      "Low sugar diet",
+      "Regular exercise",
+      "Foot care"
+    ]
+  },
+  "Hypertension": {
+    "severity": "moderate",
+    "explanation": "Persistently high blood pressure increasing cardiovascular risk.",
+    "precautions": [
+      "Monitor BP regularly",
+      "Reduce salt intake",
+      "Avoid stress"
+    ],
+    "recommendations": [
+      "Antihypertensive medication",
+      "Low-sodium diet",
+      "Regular exercise",
+      "Limit alcohol"
+    ]
+  },
+  "Heart Disease": {
+    "severity": "severe",
+    "explanation": "Conditions affecting heart function including coronary artery disease.",
+    "precautions": [
+      "Seek specialist care",
+      "Take medication as prescribed",
+      "Avoid smoking"
+    ],
+    "recommendations": [
+      "Cardioprotective medication",
+      "Cardiac rehabilitation",
+      "Heart-healthy diet"
+    ]
+  },
+  "Migraine": {
+    "severity": "moderate",
+    "explanation": "Neurological condition causing intense recurrent headaches.",
+    "precautions": [
+      "Identify and avoid triggers",
+      "Rest in dark quiet room"
+    ],
+    "recommendations": [
+      "Triptans or analgesics",
+      "Cold/warm compress",
+      "Preventive medication if frequent"
+    ]
+  },
+  "Anxiety Disorder": {
+    "severity": "mild",
+    "explanation": "Persistent excessive worry interfering with daily activities.",
+    "precautions": [
+      "Seek mental health support",
+      "Practice relaxation techniques",
+      "Limit caffeine"
+    ],
+    "recommendations": [
+      "CBT therapy",
+      "Breathing exercises",
+      "Medication if recommended by doctor"
+    ]
+  },
+  "Depression": {
+    "severity": "moderate",
+    "explanation": "Mood disorder causing persistent sadness and loss of interest.",
+    "precautions": [
+      "Seek mental health support",
+      "Maintain routine",
+      "Stay connected with support network"
+    ],
+    "recommendations": [
+      "CBT therapy",
+      "Antidepressants if prescribed",
+      "Regular exercise",
+      "Social support"
+    ]
+  },
+  "Hypothyroidism": {
+    "severity": "mild",
+    "explanation": "Underactive thyroid gland leading to slowed metabolism.",
+    "precautions": [
+      "Take thyroid medication consistently",
+      "Regular TSH monitoring"
+    ],
+    "recommendations": [
+      "Levothyroxine as prescribed",
+      "Avoid high-fibre foods near medication",
+      "Regular blood tests"
+    ]
+  },
+  "Hyperthyroidism": {
+    "severity": "moderate",
+    "explanation": "Overactive thyroid gland speeding up metabolism.",
+    "precautions": [
+      "Seek specialist care",
+      "Avoid high iodine foods",
+      "Reduce stress"
+    ],
+    "recommendations": [
+      "Antithyroid drugs or radioiodine",
+      "Beta-blockers for symptoms",
+      "Regular monitoring"
+    ]
+  },
+  "Anaemia": {
+    "severity": "mild",
+    "explanation": "Low red blood cell count or haemoglobin causing fatigue.",
+    "precautions": [
+      "Identify and treat underlying cause",
+      "Iron-rich diet"
+    ],
+    "recommendations": [
+      "Iron or B12 supplements as indicated",
+      "Iron-rich foods (red meat, leafy greens)",
+      "Vitamin C to improve absorption"
+    ]
+  },
+  "Chickenpox": {
+    "severity": "mild",
+    "explanation": "Highly contagious viral infection causing itchy blisters.",
+    "precautions": [
+      "Isolate until all blisters crust over",
+      "Avoid scratching"
+    ],
+    "recommendations": [
+      "Calamine lotion",
+      "Antihistamines for itch",
+      "Paracetamol for fever",
+      "Antiviral if severe"
+    ]
+  },
+  "Measles": {
+    "severity": "moderate",
+    "explanation": "Highly contagious viral disease preventable by vaccination.",
+    "precautions": [
+      "Isolate",
+      "Seek medical care",
+      "Vaccinate contacts"
+    ],
+    "recommendations": [
+      "Supportive care",
+      "Vitamin A supplements",
+      "Medical monitoring"
+    ]
+  },
+  "Eczema": {
+    "severity": "mild",
+    "explanation": "Chronic inflammatory skin condition causing itchy, inflamed skin.",
+    "precautions": [
+      "Avoid known triggers",
+      "Moisturise regularly",
+      "Avoid harsh soaps"
+    ],
+    "recommendations": [
+      "Emollients/moisturisers",
+      "Topical corticosteroids",
+      "Antihistamines for itch"
+    ]
+  },
+  "Psoriasis": {
+    "severity": "mild",
+    "explanation": "Autoimmune skin condition causing rapid skin cell buildup.",
+    "precautions": [
+      "Avoid triggers (stress, infection)",
+      "Moisturise regularly"
+    ],
+    "recommendations": [
+      "Topical corticosteroids",
+      "Phototherapy",
+      "Biological agents if severe"
+    ]
+  },
+  "Arthritis": {
+    "severity": "moderate",
+    "explanation": "Inflammation of one or more joints causing pain and stiffness.",
+    "precautions": [
+      "Protect joints",
+      "Stay active within limits",
+      "Maintain healthy weight"
+    ],
+    "recommendations": [
+      "NSAIDs or DMARDs as prescribed",
+      "Physiotherapy",
+      "Joint protection techniques"
+    ]
+  },
+  "Osteoporosis": {
+    "severity": "moderate",
+    "explanation": "Weakening of bones increasing fracture risk.",
+    "precautions": [
+      "Fall prevention",
+      "Adequate calcium and vitamin D",
+      "Avoid smoking"
+    ],
+    "recommendations": [
+      "Calcium and Vitamin D supplements",
+      "Bisphosphonates if prescribed",
+      "Weight-bearing exercise"
+    ]
+  },
+  "GERD": {
+    "severity": "mild",
+    "explanation": "Gastroesophageal reflux disease \u2014 stomach acid flows back into the oesophagus.",
+    "precautions": [
+      "Avoid lying down after meals",
+      "Raise head of bed",
+      "Avoid trigger foods"
+    ],
+    "recommendations": [
+      "PPIs (omeprazole)",
+      "Antacids",
+      "Avoid spicy, fatty, acidic foods"
+    ]
+  },
+  "Peptic Ulcer": {
+    "severity": "moderate",
+    "explanation": "Sores in the stomach lining or small intestine.",
+    "precautions": [
+      "Avoid NSAIDs and alcohol",
+      "Complete H.pylori treatment",
+      "Eat regular small meals"
+    ],
+    "recommendations": [
+      "PPIs",
+      "H.pylori eradication therapy",
+      "Avoid irritants"
+    ]
+  },
+  "Chronic Kidney Disease": {
+    "severity": "severe",
+    "explanation": "Progressive loss of kidney function over time.",
+    "precautions": [
+      "Strict BP and blood sugar control",
+      "Avoid nephrotoxic drugs",
+      "Regular kidney function monitoring"
+    ],
+    "recommendations": [
+      "Specialist nephrology care",
+      "Low-protein diet",
+      "Dialysis if advanced"
+    ]
+  },
+  "Sleep Apnoea": {
+    "severity": "moderate",
+    "explanation": "Breathing repeatedly stops during sleep.",
+    "precautions": [
+      "Sleep on side",
+      "Avoid alcohol at night",
+      "Maintain healthy weight"
+    ],
+    "recommendations": [
+      "CPAP therapy",
+      "Weight loss",
+      "ENT assessment"
+    ]
+  },
+  "Insomnia": {
+    "severity": "mild",
+    "explanation": "Persistent difficulty falling or staying asleep.",
+    "precautions": [
+      "Maintain consistent sleep schedule",
+      "Avoid screens before bed",
+      "Limit caffeine"
+    ],
+    "recommendations": [
+      "CBT for insomnia (CBT-I)",
+      "Sleep hygiene measures",
+      "Short-term medication if needed"
+    ]
+  },
+  "Sinusitis": {
+    "severity": "mild",
+    "explanation": "Inflammation of the sinuses often following cold or allergy.",
+    "precautions": [
+      "Stay hydrated",
+      "Avoid allergens",
+      "Use humidifier"
+    ],
+    "recommendations": [
+      "Saline nasal rinse",
+      "Decongestants",
+      "Antibiotics only if bacterial"
+    ]
+  },
+  "Tonsillitis": {
+    "severity": "mild",
+    "explanation": "Inflammation of the tonsils usually caused by viral or bacterial infection.",
+    "precautions": [
+      "Rest",
+      "Stay hydrated",
+      "Complete antibiotic course if bacterial"
+    ],
+    "recommendations": [
+      "Paracetamol/ibuprofen",
+      "Warm salt water gargle",
+      "Antibiotics if streptococcal"
+    ]
+  },
+  "Conjunctivitis": {
+    "severity": "mild",
+    "explanation": "Inflammation of the conjunctiva (pink eye).",
+    "precautions": [
+      "Avoid touching eyes",
+      "Wash hands frequently",
+      "Do not share towels"
+    ],
+    "recommendations": [
+      "Antibiotic eye drops if bacterial",
+      "Antihistamine drops if allergic",
+      "Saline rinse"
+    ]
+  },
+  "Vertigo": {
+    "severity": "mild",
+    "explanation": "Sensation of spinning usually due to inner ear issues.",
+    "precautions": [
+      "Move slowly",
+      "Avoid heights",
+      "Sleep with head elevated"
+    ],
+    "recommendations": [
+      "Epley manoeuvre for BPPV",
+      "Anti-vertigo medication",
+      "ENT assessment"
+    ]
+  },
+  "Acne": {
+    "severity": "mild",
+    "explanation": "Acne: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Allergic Rhinitis": {
+    "severity": "mild",
+    "explanation": "Allergic Rhinitis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Alzheimer's Disease": {
+    "severity": "mild",
+    "explanation": "Alzheimer's Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Anaphylaxis": {
+    "severity": "mild",
+    "explanation": "Anaphylaxis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Anemia": {
+    "severity": "mild",
+    "explanation": "Anemia: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Atrial Fibrillation": {
+    "severity": "mild",
+    "explanation": "Atrial Fibrillation: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Bipolar Disorder": {
+    "severity": "mild",
+    "explanation": "Bipolar Disorder: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "COPD": {
+    "severity": "mild",
+    "explanation": "COPD: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Cataracts": {
+    "severity": "mild",
+    "explanation": "Cataracts: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Celiac Disease": {
+    "severity": "mild",
+    "explanation": "Celiac Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Cellulitis": {
+    "severity": "mild",
+    "explanation": "Cellulitis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Coronary Artery Disease": {
+    "severity": "mild",
+    "explanation": "Coronary Artery Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Crohn's Disease": {
+    "severity": "mild",
+    "explanation": "Crohn's Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Cushing's Syndrome": {
+    "severity": "mild",
+    "explanation": "Cushing's Syndrome: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Dehydration": {
+    "severity": "mild",
+    "explanation": "Dehydration: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Diabetes Type 1": {
+    "severity": "mild",
+    "explanation": "Diabetes Type 1: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Epilepsy": {
+    "severity": "mild",
+    "explanation": "Epilepsy: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Fibromyalgia": {
+    "severity": "mild",
+    "explanation": "Fibromyalgia: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Food Poisoning": {
+    "severity": "mild",
+    "explanation": "Food Poisoning: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Gallstones": {
+    "severity": "mild",
+    "explanation": "Gallstones: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Glaucoma": {
+    "severity": "mild",
+    "explanation": "Glaucoma: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Gout": {
+    "severity": "mild",
+    "explanation": "Gout: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "HIV/AIDS": {
+    "severity": "mild",
+    "explanation": "HIV/AIDS: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Heart Failure": {
+    "severity": "mild",
+    "explanation": "Heart Failure: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Heat Stroke": {
+    "severity": "mild",
+    "explanation": "Heat Stroke: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Hypotension": {
+    "severity": "mild",
+    "explanation": "Hypotension: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Hypothermia": {
+    "severity": "mild",
+    "explanation": "Hypothermia: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Lupus": {
+    "severity": "mild",
+    "explanation": "Lupus: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Lyme Disease": {
+    "severity": "mild",
+    "explanation": "Lyme Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Meningitis": {
+    "severity": "mild",
+    "explanation": "Meningitis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Multiple Sclerosis": {
+    "severity": "mild",
+    "explanation": "Multiple Sclerosis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Mumps": {
+    "severity": "mild",
+    "explanation": "Mumps: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "OCD": {
+    "severity": "mild",
+    "explanation": "OCD: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Obesity": {
+    "severity": "mild",
+    "explanation": "Obesity: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Osteoarthritis": {
+    "severity": "mild",
+    "explanation": "Osteoarthritis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "PTSD": {
+    "severity": "mild",
+    "explanation": "PTSD: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Panic Disorder": {
+    "severity": "mild",
+    "explanation": "Panic Disorder: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Parkinson's Disease": {
+    "severity": "mild",
+    "explanation": "Parkinson's Disease: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Pleurisy": {
+    "severity": "mild",
+    "explanation": "Pleurisy: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Polycystic Ovary Syndrome": {
+    "severity": "mild",
+    "explanation": "Polycystic Ovary Syndrome: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Rheumatoid Arthritis": {
+    "severity": "mild",
+    "explanation": "Rheumatoid Arthritis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Ringworm": {
+    "severity": "mild",
+    "explanation": "Ringworm: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Schizophrenia": {
+    "severity": "mild",
+    "explanation": "Schizophrenia: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Sepsis": {
+    "severity": "mild",
+    "explanation": "Sepsis: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Shingles": {
+    "severity": "mild",
+    "explanation": "Shingles: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Sleep Apnea": {
+    "severity": "mild",
+    "explanation": "Sleep Apnea: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Stroke": {
+    "severity": "mild",
+    "explanation": "Stroke: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Tension Headache": {
+    "severity": "mild",
+    "explanation": "Tension Headache: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Typhoid Fever": {
+    "severity": "mild",
+    "explanation": "Typhoid Fever: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Urticaria": {
+    "severity": "mild",
+    "explanation": "Urticaria: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  },
+  "Whooping Cough": {
+    "severity": "mild",
+    "explanation": "Whooping Cough: Consult a healthcare professional for accurate diagnosis.",
+    "precautions": [
+      "Consult a doctor",
+      "Rest",
+      "Stay hydrated"
+    ],
+    "recommendations": [
+      "Professional medical evaluation recommended"
+    ]
+  }
+}

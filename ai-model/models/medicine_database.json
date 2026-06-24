@@ -1,0 +1,202 @@
+{
+  "paracetamol": {
+    "name": "Paracetamol",
+    "generic": "Acetaminophen",
+    "category": "Analgesic / Antipyretic",
+    "purpose": "Relieves mild to moderate pain and reduces fever.",
+    "dosage": "500–1000 mg every 4–6 hours. Max 4000 mg/day.",
+    "sideEffects": ["Nausea at high doses", "Liver damage if overdosed"],
+    "precautions": ["Do not exceed 4000 mg/day", "Avoid alcohol", "Check other medicines for hidden paracetamol"],
+    "requiresPrescription": false
+  },
+  "ibuprofen": {
+    "name": "Ibuprofen",
+    "generic": "Ibuprofen",
+    "category": "NSAID",
+    "purpose": "Relieves pain, fever, and inflammation.",
+    "dosage": "200–400 mg every 4–6 hours with food. Max 1200 mg/day.",
+    "sideEffects": ["Stomach irritation", "GI bleeding risk", "Kidney impairment"],
+    "precautions": ["Take with food", "Avoid with ulcers or kidney disease", "Avoid in pregnancy"],
+    "requiresPrescription": false
+  },
+  "amoxicillin": {
+    "name": "Amoxicillin",
+    "generic": "Amoxicillin",
+    "category": "Antibiotic (Penicillin)",
+    "purpose": "Treats bacterial infections of ear, throat, chest, and urinary tract.",
+    "dosage": "250–500 mg every 8 hours.",
+    "sideEffects": ["Diarrhoea", "Nausea", "Rash", "Allergic reaction"],
+    "precautions": ["Complete full course", "Check for penicillin allergy", "Avoid if allergic to penicillin"],
+    "requiresPrescription": true
+  },
+  "azithromycin": {
+    "name": "Azithromycin",
+    "generic": "Azithromycin",
+    "category": "Antibiotic (Macrolide)",
+    "purpose": "Treats respiratory, ear, and skin infections.",
+    "dosage": "500 mg on Day 1, then 250 mg on Days 2–5.",
+    "sideEffects": ["Nausea", "Diarrhoea", "Stomach pain"],
+    "precautions": ["Complete full course", "Avoid antacids within 2 hours"],
+    "requiresPrescription": true
+  },
+  "metformin": {
+    "name": "Metformin",
+    "generic": "Metformin HCl",
+    "category": "Antidiabetic (Biguanide)",
+    "purpose": "Controls blood sugar levels in Type 2 diabetes.",
+    "dosage": "500 mg twice daily with meals; increase gradually.",
+    "sideEffects": ["Nausea and diarrhoea (early)", "Metallic taste", "Rare: lactic acidosis"],
+    "precautions": ["Take with food", "Stop before surgery or contrast imaging", "Avoid alcohol"],
+    "requiresPrescription": true
+  },
+  "omeprazole": {
+    "name": "Omeprazole",
+    "generic": "Omeprazole",
+    "category": "Proton Pump Inhibitor (PPI)",
+    "purpose": "Reduces stomach acid for GERD, ulcers, and heartburn.",
+    "dosage": "20 mg once daily 30–60 minutes before breakfast.",
+    "sideEffects": ["Headache", "Nausea", "Reduced magnesium with long-term use"],
+    "precautions": ["Take before meals", "Do not crush capsules", "Review need after 8 weeks"],
+    "requiresPrescription": false
+  },
+  "cetirizine": {
+    "name": "Cetirizine",
+    "generic": "Cetirizine HCl",
+    "category": "Antihistamine (2nd Generation)",
+    "purpose": "Treats allergic rhinitis, hives, and itching.",
+    "dosage": "10 mg once daily.",
+    "sideEffects": ["Mild drowsiness", "Dry mouth", "Headache"],
+    "precautions": ["Avoid driving if drowsy", "Avoid alcohol"],
+    "requiresPrescription": false
+  },
+  "amlodipine": {
+    "name": "Amlodipine",
+    "generic": "Amlodipine Besylate",
+    "category": "Calcium Channel Blocker",
+    "purpose": "Treats high blood pressure and angina.",
+    "dosage": "5–10 mg once daily.",
+    "sideEffects": ["Ankle swelling", "Flushing", "Dizziness", "Headache"],
+    "precautions": ["Do not stop without doctor advice", "Monitor blood pressure regularly"],
+    "requiresPrescription": true
+  },
+  "atorvastatin": {
+    "name": "Atorvastatin",
+    "generic": "Atorvastatin Calcium",
+    "category": "Statin (Lipid-Lowering)",
+    "purpose": "Lowers LDL cholesterol and reduces cardiovascular risk.",
+    "dosage": "10–80 mg once daily, usually at night.",
+    "sideEffects": ["Muscle pain", "Elevated liver enzymes", "Headache"],
+    "precautions": ["Report unexplained muscle pain immediately", "Avoid grapefruit juice", "Regular liver tests"],
+    "requiresPrescription": true
+  },
+  "salbutamol": {
+    "name": "Salbutamol",
+    "generic": "Albuterol",
+    "category": "Bronchodilator (Short-Acting Beta Agonist)",
+    "purpose": "Relieves asthma and COPD symptoms quickly.",
+    "dosage": "1–2 puffs (100–200 mcg) as needed. Max 8 puffs/day.",
+    "sideEffects": ["Tremor", "Palpitations", "Headache", "Dry mouth"],
+    "precautions": ["Reliever only — not a preventer", "Seek medical help if using more than 3 times/week"],
+    "requiresPrescription": true
+  },
+  "metronidazole": {
+    "name": "Metronidazole",
+    "generic": "Metronidazole",
+    "category": "Antibiotic / Antiprotozoal",
+    "purpose": "Treats gut infections, dental abscesses, and pelvic infections.",
+    "dosage": "200–500 mg 2–3 times daily.",
+    "sideEffects": ["Metallic taste", "Nausea", "Dark urine (harmless)"],
+    "precautions": ["Strictly avoid alcohol during and 48 hours after course", "Complete full course"],
+    "requiresPrescription": true
+  },
+  "levothyroxine": {
+    "name": "Levothyroxine",
+    "generic": "Levothyroxine Sodium",
+    "category": "Thyroid Hormone Replacement",
+    "purpose": "Treats hypothyroidism by replacing thyroid hormone.",
+    "dosage": "25–50 mcg/day initially; adjusted based on TSH levels.",
+    "sideEffects": ["Over-replacement: palpitations, tremor, weight loss, insomnia"],
+    "precautions": ["Take on empty stomach 30–60 min before breakfast", "Regular TSH blood tests", "Many drug interactions"],
+    "requiresPrescription": true
+  },
+  "sertraline": {
+    "name": "Sertraline",
+    "generic": "Sertraline HCl",
+    "category": "Antidepressant (SSRI)",
+    "purpose": "Treats depression, anxiety, OCD, PTSD, and panic disorder.",
+    "dosage": "25–50 mg/day initially; up to 200 mg/day.",
+    "sideEffects": ["Nausea", "Insomnia", "Sexual dysfunction", "Dry mouth"],
+    "precautions": ["Do NOT stop abruptly — taper slowly", "Allow 4–6 weeks for full effect", "Avoid with MAOIs"],
+    "requiresPrescription": true
+  },
+  "diclofenac": {
+    "name": "Diclofenac",
+    "generic": "Diclofenac Sodium",
+    "category": "NSAID",
+    "purpose": "Relieves moderate to severe pain and inflammation.",
+    "dosage": "50 mg 2–3 times daily with food.",
+    "sideEffects": ["GI irritation", "Elevated liver enzymes", "Fluid retention"],
+    "precautions": ["Take with food", "Avoid in pregnancy", "Avoid with heart disease or kidney disease"],
+    "requiresPrescription": true
+  },
+  "prednisolone": {
+    "name": "Prednisolone",
+    "generic": "Prednisolone",
+    "category": "Corticosteroid",
+    "purpose": "Anti-inflammatory and immunosuppressive for many conditions.",
+    "dosage": "5–60 mg/day as prescribed, with food.",
+    "sideEffects": ["Weight gain", "Raised blood sugar", "Increased infection risk", "Bone thinning"],
+    "precautions": ["NEVER stop abruptly — must taper dose slowly", "Monitor blood sugar", "Carry steroid card"],
+    "requiresPrescription": true
+  },
+  "ondansetron": {
+    "name": "Ondansetron",
+    "generic": "Ondansetron HCl",
+    "category": "Anti-Emetic (5-HT3 antagonist)",
+    "purpose": "Prevents and treats nausea and vomiting.",
+    "dosage": "4–8 mg 1–3 times daily.",
+    "sideEffects": ["Headache", "Constipation", "Dizziness"],
+    "precautions": ["Inform doctor of heart conditions", "Avoid with QT-prolonging drugs"],
+    "requiresPrescription": true
+  },
+  "ciprofloxacin": {
+    "name": "Ciprofloxacin",
+    "generic": "Ciprofloxacin HCl",
+    "category": "Antibiotic (Fluoroquinolone)",
+    "purpose": "Treats UTIs, respiratory, skin and GI infections.",
+    "dosage": "250–750 mg twice daily.",
+    "sideEffects": ["Nausea", "Sun sensitivity", "Tendon damage (rare)"],
+    "precautions": ["Avoid prolonged sun exposure", "Complete full course", "Not recommended under 18"],
+    "requiresPrescription": true
+  },
+  "aspirin": {
+    "name": "Aspirin",
+    "generic": "Acetylsalicylic Acid",
+    "category": "NSAID / Antiplatelet",
+    "purpose": "Pain and fever relief. Low-dose: prevention of heart attack and stroke.",
+    "dosage": "Pain: 300–600 mg every 4–6 hours. Cardiac: 75–100 mg/day.",
+    "sideEffects": ["Stomach irritation", "GI bleeding", "Tinnitus at high doses"],
+    "precautions": ["NOT for children under 16", "Avoid with ulcers", "Avoid in pregnancy"],
+    "requiresPrescription": false
+  },
+  "loratadine": {
+    "name": "Loratadine",
+    "generic": "Loratadine",
+    "category": "Antihistamine (Non-Sedating)",
+    "purpose": "Treats hay fever, hives, and allergic symptoms without causing drowsiness.",
+    "dosage": "10 mg once daily.",
+    "sideEffects": ["Headache", "Dry mouth", "Rarely: drowsiness"],
+    "precautions": ["Safe to drive (non-sedating)", "Avoid alcohol"],
+    "requiresPrescription": false
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "generic": "Tramadol HCl",
+    "category": "Opioid Analgesic",
+    "purpose": "Relieves moderate to severe pain.",
+    "dosage": "50–100 mg every 4–6 hours. Max 400 mg/day.",
+    "sideEffects": ["Nausea", "Dizziness", "Drowsiness", "Risk of dependence"],
+    "precautions": ["Do not drive", "Risk of dependence — use short term only", "Avoid alcohol", "Avoid with SSRIs"],
+    "requiresPrescription": true
+  }
+}

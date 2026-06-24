@@ -1,0 +1,25 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python AI Model files (Crucial to prevent Git from crashing)
+ai-model/venv/
+ai-model/__pycache__/
+ai-model/.pytest_cache/
+ai-model/models/*.pkl
+ai-model/models/*.h5
+ai-model/models/*.onnx
+*.pyc
+
+# Heavy datasets
+ai-model/medical_symptom_dataset.csv
+
+# Backend dependencies (Assuming node or python backend)
+backend/node_modules/
+backend/venv/
+backend/.env

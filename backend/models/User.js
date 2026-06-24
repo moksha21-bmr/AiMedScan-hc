@@ -1,0 +1,58 @@
+const { DataTypes } = require("sequelize");
+const { sequelize } = require("../config/database");
+const bcrypt = require("bcryptjs");
+
+const User = sequelize.define(
+  "User",
+  {
+    id: {
+      type:          DataTypes.INTEGER,
+      primaryKey:    true,
+      autoIncrement: true,
+    },
+    name: {
+      type:      DataTypes.STRING,
+      allowNull: false,
+      validate: {
+        len: { args: [2, 100], msg: "Name must be at least 2 characters." },
+      },
+    },
+    email: {
+      type:      DataTypes.STRING,
+      allowNull: false,
+      unique:    true,
+      validate: {
+        isEmail: { msg: "Please enter a valid email." },
+      },
+    },
+    password: {
+      type:      DataTypes.STRING,
+      allowNull: false,
+      validate: {
+        len: { args: [6, 255], msg: "Password must be at least 6 characters." },
+      },
+    },
+  },
+  { timestamps: true }
+);
+
+// Hash password before create
+User.beforeCreate(async (user) => {
+  const salt   = await bcrypt.genSalt(10);
+  user.password = await bcrypt.hash(user.password, salt);
+});
+
+// Hash password before update (only if changed)
+User.beforeUpdate(async (user) => {
+  if (user.changed("password")) {
+    const salt   = await bcrypt.genSalt(10);
+    user.password = await bcrypt.hash(user.password, salt);
+  }
+});
+
+// Instance method – compare passwords
+User.prototype.matchPassword = async function (enteredPassword) {
+  return bcrypt.compare(enteredPassword, this.password);
+};
+
+module.exports = User;
